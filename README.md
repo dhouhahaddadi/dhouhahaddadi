@@ -1,8 +1,8 @@
 # Hi, I'm Dhouha 👋
 
 🎓 3rd Year Software Engineering Student at ESPRIT  
-💻 Passionate about Full Stack Development, AI & Systems  
-🚀 Interested in LLMs, REST APIs and Software Architecture  
+ Passionate about Full Stack Development, AI & Systems  
+ Interested in LLMs, REST APIs and Software Architecture  
 
 ---
 
