@@ -1,16 +1,45 @@
-## Hi there 👋
+# Hi, I'm Dhouha 👋
 
-<!--
-**dhouhahaddadi/dhouhahaddadi** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 3rd Year Software Engineering Student at ESPRIT  
+💻 Passionate about Full Stack Development, AI & Systems  
+🚀 Interested in LLMs, REST APIs and Software Architecture  
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🛠 Tech Stack
+
+### Languages
+- Python
+- Java
+- C++
+- PHP
+- JavaScript
+- SQL
+
+### Frameworks & Tools
+- Symfony
+- JavaFX
+- Qt
+- FlutterFlow
+- Linux
+
+
+---
+
+## 📌 Featured Projects
+
+### 🎓 Student Life Platform
+Symfony + JavaFX platform connected with REST APIs.
+
+### ✈ Travel Planner Mobile App
+Cross-platform mobile app developed with FlutterFlow.
+
+### 🌐 Tunisian Heritage Platform
+Full-stack web platform for preserving Tunisian heritage.
+
+---
+
+## 📫 Contact
+
+- LinkedIn: linkedin.com/in/dhouha-haddadi
+- Email: dhouha.haddadi@esprit.tn
